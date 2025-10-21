@@ -3,6 +3,9 @@ on:
     types: [created]
 
 name: Release to brew
+permissions:
+  contents: read
+
 jobs:
   homebrew-pr:
     name: Homebrew Bump Formula PR

@@ -3,6 +3,9 @@ on:
     types: [opened, synchronize, reopened, labeled, unlabeled]
 
 name: Upload deb package to artifacts
+permissions:
+  contents: read
+
 jobs:
   ubuntu-20_04-package:
     if: "contains(github.event.pull_request.labels.*.name, 'create-deb-package')"

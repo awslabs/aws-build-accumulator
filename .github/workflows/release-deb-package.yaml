@@ -3,6 +3,9 @@ on:
     types: [created]
 
 name: Release deb package
+permissions:
+  contents: write
+
 jobs:
   ubuntu-20_04-package:
     name: Generate ubuntu-20.04 debian package
