@@ -5,6 +5,9 @@ on:
   push:
     branches: [ release, develop ]
 
+permissions:
+  contents: read
+
 jobs:
   test-litani:
     if: "!contains(github.event.pull_request.labels.*.name, 'no-test')"
