@@ -3,6 +3,10 @@ on:
     types: [created]  
 
 name: Update documentation
+permissions:
+  contents: write
+  pages: write
+
 jobs:
   update-documentation:
     name: Update gh-pages
